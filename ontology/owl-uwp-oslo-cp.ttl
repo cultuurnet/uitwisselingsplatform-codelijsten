@@ -1054,10 +1054,26 @@ dcterms:Location rdf:type owl:Class ;
                  rdfs:label "Locatie"@nl .
 
 
+###  https://data.publiq.be/ns/uitdatabank#Place
+udb:Place rdf:type owl:Class ;
+          rdfs:subClassOf dcterms:Location ;
+          rdfs:comment "Locatie afkomstig uit UiTdatabank."@nl ;
+          skos:scopeNote "Af te leiden voor dcterms:Location-instanties met subject-URI-prefix https://data.publiq.be/id/place/udb/ ."@nl ;
+          rdfs:label "UiTdatabank-locatie"@nl .
+
+
 ###  http://www.cidoc-crm.org/cidoc-crm/E7_Activity
 cidoc:E7_Activity rdf:type owl:Class ;
                   rdfs:comment "Een activiteit die plaatsvindt in de tijd en ruimte."@nl ;
                   rdfs:label "Activiteit"@nl .
+
+
+###  https://data.publiq.be/ns/uitdatabank#Event
+udb:Event rdf:type owl:Class ;
+          rdfs:subClassOf cidoc:E7_Activity ;
+          rdfs:comment "Activiteit afkomstig uit UiTdatabank."@nl ;
+          skos:scopeNote "Af te leiden voor cidoc:E7_Activity-instanties met subject-URI-prefix https://data.publiq.be/id/event/udb/ ."@nl ;
+          rdfs:label "UiTdatabank-activiteit"@nl .
 
 
 ###  http://www.cidoc-crm.org/cidoc-crm/E92_Spacetime_Volume
@@ -1171,6 +1187,14 @@ cp:Organisator rdf:type owl:Class ;
                rdfs:subClassOf cp:Realisator ;
                rdfs:comment "Een realisator die activiteiten organiseert."@nl ;
                rdfs:label "Organisator"@nl .
+
+
+###  https://data.publiq.be/ns/uitdatabank#Organizer
+udb:Organizer rdf:type owl:Class ;
+              rdfs:subClassOf cp:Organisator ;
+              rdfs:comment "Organisator afkomstig uit UiTdatabank."@nl ;
+              skos:scopeNote "Af te leiden voor cp:Organisator-instanties met subject-URI-prefix https://data.publiq.be/id/organizer/udb/ ."@nl ;
+              rdfs:label "UiTdatabank-organisator"@nl .
 
 
 ###  https://data.vlaanderen.be/ns/cultuurparticipatie#Participant

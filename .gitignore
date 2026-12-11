@@ -1,2 +1,4 @@
 .venv
 .temp/
+.DS_Store
+ontology/ONTBREKENDE-TERMEN.md
